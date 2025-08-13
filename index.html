@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Produtos naturais de qualidade: castanhas, grãos, snacks e muito mais. Peça pelo WhatsApp.">
+    <meta name="keywords" content="produtos naturais, castanhas, grãos, snacks, alimentação saudável">
+    <meta name="author" content="Sua Empresa">
+    <title>Produtos Naturais</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Produtos Naturais</div>
+    <nav class="menu">
+        <a href="#produtos">Produtos</a>
+        <a href="#objetivo">Nosso Objetivo</a>
+    </nav>
+</header>
+
+<section id="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="grid-produtos">
+        <div class="card" data-produto>
+            <div class="img-produto"></div>
+            <h3>Castanhas Selecionadas</h3>
+            <p>Ricas em nutrientes e sabor.</p>
+        </div>
+        <div class="card" data-produto>
+            <div class="img-produto"></div>
+            <h3>Mix de Grãos</h3>
+            <p>Perfeito para um lanche saudável.</p>
+        </div>
+        <div class="card" data-produto>
+            <div class="img-produto"></div>
+            <h3>Snacks de Amendoim</h3>
+            <p>Crocante e saboroso.</p>
+        </div>
+    </div>
+</section>
+
+<section id="objetivo">
+    <h2>Nosso Objetivo</h2>
+    <p> Levar saúde e sabor para o seu dia a dia com produtos naturais de alta qualidade. Cada castanha, grão e snack é selecionado com cuidado para você aproveitar o melhor da natureza, de forma prática e deliciosa.</p>
+</section>
+
+<a href="https://wa.me/5599999999999" class="whatsapp-flutuante" target="_blank">
+    <img src="img/whatsapp.png" alt="WhatsApp">
+</a>
+
+<div class="modal" id="modal-produto">
+    <div class="modal-conteudo">
+        <span class="fechar">&times;</span>
+        <div class="carousel">
+            <div class="carousel-container">
+                <div class="carousel-slide"></div>
+                <div class="carousel-slide"></div>
+                <div class="carousel-slide"></div>
+            </div>
+            <button class="carousel-btn prev">&#10094;</button>
+            <button class="carousel-btn next">&#10095;</button>
+            <div class="carousel-dots"></div>
+        </div>
+        <div class="descricao">
+            <h3 id="modal-titulo">Produto</h3>
+            <p id="modal-desc">Descrição detalhada do produto.</p>
+            <a id="modal-whatsapp" href="#" target="_blank" class="btn-whatsapp">Comprar pelo WhatsApp</a>
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
